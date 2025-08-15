@@ -1,0 +1,94 @@
+/* NodesPanel Styles - Left sidebar for draggable node types */
+/* Panel dimensions and z-index values are defined in flowConfig.ts uiConfig */
+
+.nodes-panel {
+  /* Position panel on the left side of the screen */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px; /* Matches uiConfig.nodesPanelWidth */
+  height: 100vh;
+
+  /* Styling and layout */
+  background: #1a1a1a;
+  border-right: 1px solid #333;
+  padding: 16px;
+  z-index: 1000; /* Matches uiConfig.zIndex.panels - ensures panel stays above the canvas */
+
+  /* Flex layout for vertical arrangement */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Panel header styling */
+.panel-header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #333;
+}
+
+.panel-header h3 {
+  margin: 0 0 8px 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.panel-header p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+}
+
+/* Container for the list of node types */
+.nodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Individual draggable node item */
+.node-item {
+  /* Layout */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+
+  /* Styling */
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+  cursor: grab;
+
+  /* Transitions for smooth hover effects */
+  transition: all 0.2s ease;
+}
+
+/* Hover state for node items */
+.node-item:hover {
+  background: #333;
+  border-color: #555;
+  transform: translateY(-1px);
+}
+
+/* Active state when being dragged */
+.node-item:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+/* Node icon styling */
+.node-icon {
+  font-size: 16px;
+  width: 20px;
+  text-align: center;
+}
+
+/* Node label text */
+.node-label {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  user-select: none; /* Prevent text selection during drag */
+}

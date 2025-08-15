@@ -1,0 +1,135 @@
+/* TextNode Styles - Custom node for text messages */
+
+.text-node {
+  /* Layout and sizing */
+  min-width: 200px;
+  max-width: 300px;
+  border-radius: 8px;
+
+  /* Styling */
+  background: #ffffff;
+  border: 2px solid #e1e5e9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  /* Text styling */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Hover effect */
+  transition: all 0.2s ease;
+}
+
+.text-node:hover {
+  border-color: #646cff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Selected state - when node is selected in React Flow */
+.text-node--selected {
+  border-color: #646cff !important;
+  box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.3) !important;
+}
+
+/* Node header - contains icon and title */
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px 8px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+  border-radius: 6px 6px 0 0;
+}
+
+.node-icon {
+  font-size: 16px;
+}
+
+.node-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex: 1; /* Take up remaining space */
+}
+
+/* Node ID display - shows the unique node identifier */
+.node-id {
+  font-size: 10px;
+  color: #9ca3af;
+  font-weight: 400;
+  background: #e5e7eb;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Node content - displays the text message */
+.node-content {
+  padding: 12px 16px;
+}
+
+.node-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #111827;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Node header - contains icon and title */
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px 8px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+  border-radius: 6px 6px 0 0;
+}
+
+.node-icon {
+  font-size: 16px;
+}
+
+.node-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex: 1; /* Take up remaining space */
+}
+
+/* Node ID display - shows the unique node identifier */
+.node-id {
+  font-size: 10px;
+  color: #9ca3af;
+  font-weight: 400;
+  background: #e5e7eb;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Node content - displays the text message */
+.node-content {
+  padding: 12px 16px;
+}
+
+.node-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #111827;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Let React Flow handle all the handle positioning and styling */
+/* Custom handle styles are defined inline in the component */
+
+/* Basic handle styling that doesn't interfere with positioning */
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #646cff;
+  border: 2px solid white;
+}

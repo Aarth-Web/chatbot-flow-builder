@@ -1,0 +1,72 @@
+/* React Flow Application Styles - Main Container */
+/* Configuration values are defined in flowConfig.ts uiConfig */
+
+/* Reset the root container styles for React Flow */
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Ensure the React Flow canvas fills the viewport but accounts for the side panels */
+/* Panel widths: NodesPanel (250px), SettingsPanel (300px) - see flowConfig.ts uiConfig */
+.react-flow__container {
+  width: calc(
+    100% - 300px
+  ); /* Subtract maximum panel width (300px for SettingsPanel, 250px for NodesPanel) */
+  height: 100%;
+  margin-left: 300px; /* Offset by maximum panel width for proper spacing */
+}
+
+/* Save button positioned in top-right corner */
+/* Button styling follows theme defined in flowConfig.ts */
+.save-button {
+  /* Position in top-right corner */
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1001; /* Above other UI elements including React Flow controls */
+
+  /* Styling - primary color from configuration */
+  background: #646cff; /* Primary button color - matches uiConfig.colors.primary */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  /* Visual effects for better UX */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+
+  /* Flex layout for icon and text */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.save-button:hover {
+  background: #5145cc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.save-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.save-button:hover {
+  background: #5145cc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.save-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
